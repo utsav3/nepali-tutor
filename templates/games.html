@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Games - Nepali Language Tutor</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-link">← Back to Home</a>
+            <h1>🎮 Learning Games</h1>
+            <p class="subtitle">Have fun while learning Nepali!</p>
+        </header>
+
+        <div class="games-menu">
+            <div class="game-card" onclick="startGame('quiz')">
+                <span class="icon">❓</span>
+                <h3>Quiz Challenge</h3>
+                <p>Test your knowledge!</p>
+            </div>
+
+            <div class="game-card" onclick="startGame('matching')">
+                <span class="icon">🎯</span>
+                <h3>Matching Game</h3>
+                <p>Match Nepali words with English!</p>
+            </div>
+
+            <div class="game-card" onclick="startGame('scramble')">
+                <span class="icon">🔤</span>
+                <h3>Word Scramble</h3>
+                <p>Unscramble the letters!</p>
+            </div>
+
+            <div class="game-card" onclick="startGame('fillblank')">
+                <span class="icon">📝</span>
+                <h3>Fill in the Blank</h3>
+                <p>Complete the sentences!</p>
+            </div>
+        </div>
+
+        <div id="gameArea" style="display: none;">
+            <div id="categorySelection" class="category-selection">
+                <h2>Choose a Category</h2>
+                <div id="categoriesGrid" class="categories-grid"></div>
+            </div>
+
+            <div id="gameContent" style="display: none;">
+                <!-- Game content will be loaded here -->
+            </div>
+
+            <button onclick="backToMenu()" class="btn btn-outline" style="margin-top: 20px;">← Back to Games Menu</button>
+        </div>
+    </div>
+
+    <script src="/static/js/games.js"></script>
+</body>
+</html>

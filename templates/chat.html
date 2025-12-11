@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Tutor Chat - Nepali Language Tutor</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-link">← Back to Home</a>
+            <h1>🤖 Chat with Your AI Tutor</h1>
+            <p class="subtitle">Ask me anything about Nepali language!</p>
+        </header>
+
+        <div class="chat-container">
+            <div id="chatMessages" class="chat-messages">
+                <div class="message bot-message">
+                    <p>Namaste! 🙏 I'm your Nepali language tutor. Ask me anything about learning Nepali!</p>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input 
+                    type="text" 
+                    id="chatInput" 
+                    placeholder="Type your question here..."
+                    class="chat-input"
+                    onkeypress="handleChatKeyPress(event)"
+                >
+                <button onclick="sendMessage()" class="btn btn-primary">Send 📤</button>
+            </div>
+
+            <div class="quick-questions">
+                <p><strong>Try asking:</strong></p>
+                <button onclick="askQuestion('How do I say hello in Nepali?')" class="quick-q-btn">How do I say hello?</button>
+                <button onclick="askQuestion('Teach me numbers 1-5')" class="quick-q-btn">Teach me numbers</button>
+                <button onclick="askQuestion('What are the vowels in Nepali?')" class="quick-q-btn">Nepali vowels?</button>
+                <button onclick="askQuestion('How do I introduce myself?')" class="quick-q-btn">Introduce myself?</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson - Nepali Language Tutor</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-link">← Back to Home</a>
+            <h1 id="lessonTitle">Loading...</h1>
+        </header>
+
+        <div class="lesson-content">
+            <div class="lesson-header">
+                <span id="lessonCategory" class="category-badge"></span>
+                <span id="lessonLevel" class="level-badge"></span>
+            </div>
+
+            <div id="lessonBody" class="lesson-body">
+                <!-- Lesson content will be loaded here -->
+            </div>
+
+            <div class="lesson-actions">
+                <button onclick="speakLesson()" class="btn btn-voice">🔊 Listen</button>
+                <button onclick="markComplete()" class="btn btn-success">✓ Mark as Complete</button>
+            </div>
+
+            <div class="practice-section">
+                <h3>Practice Time! 🎯</h3>
+                <div id="practiceArea">
+                    <p>Try repeating the words and phrases out loud!</p>
+                    <button onclick="startVoicePractice()" class="btn btn-secondary">🎤 Practice Speaking</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="navigation-buttons">
+            <button onclick="previousLesson()" class="btn btn-outline">← Previous</button>
+            <button onclick="nextLesson()" class="btn btn-outline">Next →</button>
+        </div>
+    </div>
+
+    <script src="/static/js/lesson.js"></script>
+</body>
+</html>

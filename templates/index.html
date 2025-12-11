@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nepali Language Tutor - Learn Nepali the Fun Way! 🎉</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🇳🇵 Nepali Language Tutor</h1>
+            <p class="subtitle">Learn Nepali in a fun and interactive way!</p>
+        </header>
+
+        <div class="welcome-section">
+            <h2>Welcome, Young Learner! 👋</h2>
+            <p>Ready to start your Nepali learning adventure?</p>
+            
+            <div class="user-setup" id="userSetup">
+                <input type="text" id="userName" placeholder="What's your name?" class="input-field">
+                <input type="number" id="userAge" placeholder="How old are you?" class="input-field" min="5" max="12">
+                <button onclick="createUser()" class="btn btn-primary">Let's Start!</button>
+            </div>
+            
+            <div id="userWelcome" style="display: none;">
+                <h3 id="welcomeMessage"></h3>
+            </div>
+        </div>
+
+        <div id="mainContent" style="display: none;">
+            <div class="quick-actions">
+                <a href="/games" class="action-card">
+                    <span class="icon">🎮</span>
+                    <h3>Learning Games</h3>
+                    <p>Play fun games and learn!</p>
+                </a>
+                <a href="/chat" class="action-card">
+                    <span class="icon">🤖</span>
+                    <h3>AI Tutor</h3>
+                    <p>Chat with your friendly AI teacher!</p>
+                </a>
+            </div>
+
+            <section class="categories-section">
+                <h2>Choose What to Learn 📚</h2>
+                <div id="categoriesList" class="categories-grid"></div>
+            </section>
+
+            <section class="lessons-section">
+                <h2>Your Lessons ✨</h2>
+                <div id="lessonsList" class="lessons-grid"></div>
+            </section>
+
+            <section class="progress-section">
+                <h2>Your Progress 📊</h2>
+                <div id="progressContainer">
+                    <p>Keep learning to see your progress here!</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>
