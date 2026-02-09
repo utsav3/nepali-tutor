@@ -29,16 +29,52 @@
         </div>
 
         <div id="mainContent" style="display: none;">
+            <!-- Featured Section -->
+            <section class="featured-section">
+                <h2>🌟 Featured Today</h2>
+                <div class="featured-grid">
+                    <div class="featured-card" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                        <span class="icon">📖</span>
+                        <h3>New Stories Added!</h3>
+                        <p>Read "The Lion and the Mouse" and more!</p>
+                        <button onclick="filterLessons('stories')" class="btn btn-primary">Read Now</button>
+                    </div>
+                    <div class="featured-card" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%); color: white;">
+                        <span class="icon">🎯</span>
+                        <h3>Daily Challenge</h3>
+                        <p>Complete 3 lessons today!</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 0%;"></div>
+                        </div>
+                    </div>
+                    <div class="featured-card" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                        <span class="icon">🏆</span>
+                        <h3>Your Achievements</h3>
+                        <p id="achievementText">Start learning to earn badges!</p>
+                        <div class="badges">
+                            <span class="badge">⭐</span>
+                            <span class="badge">🎨</span>
+                            <span class="badge">📚</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
             <div class="quick-actions">
-                <a href="/games" class="action-card">
+                <a href="/games" class="action-card" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white;">
                     <span class="icon">🎮</span>
                     <h3>Learning Games</h3>
                     <p>Play fun games and learn!</p>
                 </a>
-                <a href="/chat" class="action-card">
+                <a href="/chat" class="action-card" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%); color: white;">
                     <span class="icon">🤖</span>
                     <h3>AI Tutor</h3>
                     <p>Chat with your friendly AI teacher!</p>
+                </a>
+                <a href="/progress" class="action-card" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%); color: white;">
+                    <span class="icon">📊</span>
+                    <h3>My Progress</h3>
+                    <p>See how much you've learned!</p>
                 </a>
             </div>
 
@@ -49,13 +85,33 @@
 
             <section class="lessons-section">
                 <h2>Your Lessons ✨</h2>
+                <div class="filter-buttons">
+                    <button class="btn btn-outline" onclick="filterLessons('all')">All</button>
+                    <button class="btn btn-outline" onclick="filterLessons('alphabet')">Alphabet</button>
+                    <button class="btn btn-outline" onclick="filterLessons('stories')">Stories</button>
+                    <button class="btn btn-outline" onclick="filterLessons('vocabulary')">Vocabulary</button>
+                </div>
                 <div id="lessonsList" class="lessons-grid"></div>
             </section>
 
             <section class="progress-section">
                 <h2>Your Progress 📊</h2>
-                <div id="progressContainer">
-                    <p>Keep learning to see your progress here!</p>
+                <div id="progressContainer" class="progress-cards">
+                    <div class="stat-card">
+                        <span class="stat-icon">📚</span>
+                        <h3 id="totalLessonsCompleted">0</h3>
+                        <p>Lessons Completed</p>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">🔥</span>
+                        <h3 id="currentStreak">0</h3>
+                        <p>Day Streak</p>
+                    </div>
+                    <div class="stat-card">
+                        <span class="stat-icon">⭐</span>
+                        <h3 id="averageScore">0%</h3>
+                        <p>Average Score</p>
+                    </div>
                 </div>
             </section>
         </div>

@@ -14,7 +14,9 @@ function startGame(gameType) {
 // Load available categories
 async function loadCategories() {
     try {
-        const response = await fetch('/api/games/categories');
+        const response = await fetch('/api/games/categories', {
+            credentials: 'include'
+        });
         const data = await response.json();
         
         const grid = document.getElementById('categoriesGrid');
@@ -287,16 +289,18 @@ function displayFillInBlank(data) {
                 <h3>${data.sentence.replace('____', '<span class="blank">____</span>')}</h3>
             </div>
             <p class="hint">💡 Hint: ${data.hint}</p>
-            <input type="text" id="blankInput" class="input-field" placeholder="Type the missing word...">
-            <button onclick="checkBlank('${data.answer}')" class="btn btn-primary">Check Answer</button>
-            <button onclick="loadFillInBlank()" class="btn btn-secondary">New Sentence</button>
+            <div class="options-grid">
+                ${data.options.map(opt => `
+                    <button class="option-btn" onclick="checkBlank('${opt}', '${data.answer}')">${opt}</button>
+                `).join('')}
+            </div>
+            <button onclick="loadFillInBlank()" class="btn btn-secondary" style="margin-top: 20px;">New Sentence</button>
             <div id="blankFeedback"></div>
         </div>
     `;
 }
 
-function checkBlank(correctAnswer) {
-    const userAnswer = document.getElementById('blankInput').value.trim();
+function checkBlank(userAnswer, correctAnswer) {
     const feedback = document.getElementById('blankFeedback');
     
     if (userAnswer === correctAnswer) {
@@ -304,6 +308,9 @@ function checkBlank(correctAnswer) {
         setTimeout(loadFillInBlank, 2000);
     } else {
         feedback.innerHTML = `<p class="error">❌ Not quite! The answer is: ${correctAnswer}</p>`;
+        setTimeout(() => {
+            feedback.innerHTML = '';
+        }, 2000);
     }
 }
 

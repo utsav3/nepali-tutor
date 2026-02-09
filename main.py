@@ -70,6 +70,12 @@ async def games_page(request: Request):
     return templates.TemplateResponse("games.html", {"request": request})
 
 
+@app.get("/progress", response_class=HTMLResponse)
+async def progress_page(request: Request):
+    """Progress dashboard page"""
+    return templates.TemplateResponse("progress.html", {"request": request})
+
+
 @app.get("/health")
 async def health_check():
     """Health check endpoint"""

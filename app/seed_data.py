@@ -260,13 +260,90 @@ The sibilants and aspirate! Final consonant group! 🎉
 
 🎊 Congratulations! You learned all 36 Nepali consonants! You're amazing! 🌟"""
     },
+    {
+        "title": "All 36 Nepali Consonants Reference",
+        "category": "alphabet",
+        "level": 3,
+        "order_index": 10,
+        "content": """# All 36 Nepali Consonants (व्यञ्जनहरू)
+
+Complete reference guide to ALL Nepali consonants! 📚✨
+
+## क-वर्ग (Ka-varga) - 5 consonants:
+**क** (ka) - कमल (kamal) = lotus
+**ख** (kha) - खाना (khaanaa) = food
+**ग** (ga) - गाई (gaai) = cow
+**घ** (gha) - घर (ghar) = house
+**ङ** (nga) - अङ्ग (anga) = body part
+
+## च-वर्ग (Cha-varga) - 5 consonants:
+**च** (cha) - चरा (chara) = bird
+**छ** (chha) - छाता (chhaataa) = umbrella
+**ज** (ja) - जल (jal) = water
+**झ** (jha) - झण्डा (jhandaa) = flag
+**ञ** (ña) - अञ्जना (añjanaa) = name
+
+## ट-वर्ग (Retroflex Ta-varga) - 5 consonants:
+**ट** (ṭa) - टमाटर (ṭamaaṭar) = tomato
+**ठ** (ṭha) - ठूलो (ṭhulo) = big
+**ड** (ḍa) - डम्रु (ḍamru) = drum
+**ढ** (ḍha) - ढोका (ḍhokaa) = door
+**ण** (ṇa) - कण (kaṇa) = particle
+
+## त-वर्ग (Dental Ta-varga) - 5 consonants:
+**त** (ta) - तारा (taaraa) = star
+**थ** (tha) - थाल (thaal) = plate
+**द** (da) - दाल (daal) = lentils
+**ध** (dha) - धनु (dhanu) = bow
+**न** (na) - नाक (naak) = nose
+
+## प-वर्ग (Pa-varga) - 5 consonants:
+**प** (pa) - पानी (paani) = water
+**फ** (pha) - फूल (phul) = flower
+**ब** (ba) - बाघ (baagh) = tiger
+**भ** (bha) - भात (bhaat) = rice
+**म** (ma) - माया (maayaa) = love
+
+## अन्तस्थ (Antastha - Semi-vowels) - 4 consonants:
+**य** (ya) - युवा (yuvaa) = youth
+**र** (ra) - रङ (raṅ) = color
+**ल** (la) - लामो (laamo) = long
+**व** (va) - वन (van) = forest
+
+## ऊष्म (Ushma - Sibilants) - 4 consonants:
+**श** (sha) - शान्ति (shaanti) = peace
+**ष** (ṣa) - षड्यन्त्र (ṣaḍyantra) = conspiracy
+**स** (sa) - साथी (saathi) = friend
+**ह** (ha) - हात (haat) = hand
+
+## संयुक्त अक्षर (Conjunct Consonants) - 3 common:
+**क्ष** (kṣa) - क्षमा (kṣamaa) = forgiveness
+**त्र** (tra) - मित्र (mitra) = friend
+**ज्ञ** (gya) - ज्ञान (gyaan) = knowledge
+
+---
+
+## Complete List in Order:
+क ख ग घ ङ (5)
+च छ ज झ ञ (5)
+ट ठ ड ढ ण (5)
+त थ द ध न (5)
+प फ ब भ म (5)
+य र ल व (4)
+श ष स ह (4)
+क्ष त्र ज्ञ (3)
+
+**Total: 36 consonants + 3 conjuncts = 39!** 🎉
+
+🏆 You now know the complete Nepali consonant system! Print this as your reference guide! 📄"""
+    },
     
     # Numbers
     {
         "title": "Numbers 1-10 (संख्याहरू)",
         "category": "numbers",
         "level": 1,
-        "order_index": 10,
+        "order_index": 11,
         "content": """# Numbers 1-10 (संख्याहरू)
 
 Let's count in Nepali! 🔢
@@ -294,7 +371,7 @@ Can you count to 10 backwards? Try it! 🎯"""
         "title": "Numbers 11-20 (संख्याहरू)",
         "category": "numbers",
         "level": 1,
-        "order_index": 11,
+        "order_index": 12,
         "content": """# Numbers 11-20 (संख्याहरू)
 
 Ready for bigger numbers? Let's go! 🚀
@@ -321,7 +398,7 @@ Try counting from 1 to 20! Time yourself! ⏱️"""
         "title": "Numbers 20-100 (संख्याहरू)",
         "category": "numbers",
         "level": 2,
-        "order_index": 12,
+        "order_index": 13,
         "content": """# Big Numbers (संख्याहरू)
 
 Let's learn to count by tens! 💯
@@ -345,6 +422,79 @@ Let's learn to count by tens! 💯
 ## Challenge: 🎯
 How old are you in Nepali? Can you say it? 
 - म ___ वर्षको छु (ma ___ varshako chhu) = I am ___ years old"""
+    },
+    {
+        "title": "Complete Nepali Alphabet Chart",
+        "category": "alphabet",
+        "level": 3,
+        "order_index": 10,
+        "content": """# Complete Nepali Alphabet Chart 📋
+
+Your complete reference guide! 🌟
+
+## All Vowels (स्वरहरू) - 12 Total:
+
+**Short Vowels:**
+- अ (a) - आ (ā)
+- इ (i) - ई (ī) 
+- उ (u) - ऊ (ū)
+
+**Compound Vowels:**
+- ए (e) - ऐ (ai)
+- ओ (o) - औ (au)
+
+**Special:**
+- अं (aṃ) - अः (aḥ)
+
+## All Consonants (व्यञ्जनहरू) - 36 Total:
+
+**क-वर्ग (Ka-varga):**
+क ख ग घ ङ
+(ka kha ga gha ṅa)
+
+**च-वर्ग (Cha-varga):**
+च छ ज झ ञ
+(cha chha ja jha ña)
+
+**ट-वर्ग (Retroflex Ta-varga):**
+ट ठ ड ढ ण
+(ṭa ṭha ḍa ḍha ṇa)
+
+**त-वर्ग (Dental Ta-varga):**
+त थ द ध न
+(ta tha da dha na)
+
+**प-वर्ग (Pa-varga):**
+प फ ब भ म
+(pa pha ba bha ma)
+
+**Semi-vowels:**
+य र ल व
+(ya ra la va)
+
+**Sibilants & Aspirate:**
+श ष स ह
+(śa ṣa sa ha)
+
+**Conjuncts (Common combinations):**
+क्ष (kṣa) = क् + ष
+त्र (tra) = त् + र
+ज्ञ (jña) = ज् + ञ
+
+## Vowel Signs (मात्राहरू):
+When vowels are added to consonants:
+- का (kā) - कि (ki) - की (kī)
+- कु (ku) - कू (kū)
+- के (ke) - कै (kai)
+- को (ko) - कौ (kau)
+
+## Numbers (Devanagari):
+० १ २ ३ ४ ५ ६ ७ ८ ९
+(0 1 2 3 4 5 6 7 8 9)
+
+🎯 **You've learned all 48 letters of the Nepali alphabet! You're amazing!** 🏆
+
+Print this page as your reference guide! 📄"""
     },
     
     # Stories Section
@@ -916,6 +1066,691 @@ This is what Nepali people eat every day! It gives us energy!
 
 ## Fun Challenge: 👨‍🍳
 Help cook Dal Bhat at home and say all ingredients in Nepali!"""
+    },
+    
+    # More Stories
+    {
+        "title": "The Lion and the Mouse (सिंह र मुसा)",
+        "category": "stories",
+        "level": 2,
+        "order_index": 25,
+        "content": """# The Lion and the Mouse 🦁🐭
+
+A classic tale of kindness and gratitude!
+
+## Story in Nepali:
+
+एक दिन, एउटा मुसा सिंहको घाँटीमा दौडियो। 🐭
+(ek din, euṭā musā siṅhako ghā̃ṭīmā dauḍiyo.)
+
+सिंह उठ्यो र मुसालाई समात्यो! 🦁
+(siṅha uṭhyo ra musālāi samātyo!)
+
+"कृपया मलाई छोडिदिनुहोस्!" मुसाले भन्यो।
+("kṛpayā malāī chhoḍidinuhos!" musāle bhanyo.)
+
+"म तपाईंलाई कुनै दिन मद्दत गर्नेछु।" 
+("ma tapāīlāī kunai din maddat garnechhu.")
+
+सिंह हाँस्यो र मुसालाई छोड्यो। 😄
+(siṅha hā̃syo ra musālāī chhoḍyo.)
+
+केही दिनपछि, सिंह जालमा फस्यो! 🕸️
+(kehi dinapachchhi, siṅha jālamā phasyo!)
+
+मुसाले सुन्यो र दौडेर आयो! 🏃
+(musāle sunyo ra dauḍera āyo!)
+
+उसले जाल काट्यो र सिंहलाई बचायो! ✂️
+(usle jāla kāṭyo ra siṅhalāī bachāyo!)
+
+"तपाईं ठीक हुनुहुन्थ्यो," सिंहले भन्यो।
+("tapāī ṭhīk hunuhunthyo," siṅhale bhanyo.)
+
+"सानो मित्र पनि महान् हुन सक्छ!" 💪
+("sāno mitra pani mahān hun sakchha!")
+
+## English Translation:
+One day, a mouse ran over a lion's neck.
+The lion woke up and caught the mouse!
+"Please let me go!" said the mouse.
+"I will help you someday."
+The lion laughed and released the mouse.
+A few days later, the lion got trapped in a net!
+The mouse heard and came running!
+He cut the net and saved the lion!
+"You were right," said the lion.
+"Even a small friend can be great!"
+
+## Moral:
+साना काम पनि महत्वपूर्ण हुन्छन्।
+(sānā kām pani mahatvapūrṇa hunchan.)
+Small acts of kindness matter! 🌟
+
+## New Words:
+- मुसा (musā) = mouse
+- सिंह (siṅha) = lion  
+- जाल (jāla) = net
+- बचाउनु (bachāunu) = to save
+- मित्र (mitra) = friend"""
+    },
+    {
+        "title": "The Hardworking Ant (मेहनती कमिला)",
+        "category": "stories",
+        "level": 2,
+        "order_index": 26,
+        "content": """# The Hardworking Ant 🐜
+
+Learn about planning and hard work!
+
+## Story in Nepali:
+
+गर्मीको दिन थियो। ☀️
+(garmīko din thiyo.)
+
+कमिला खाना जम्मा गर्दै थियो। 🐜
+(kamilā khānā jamma gardai thiyo.)
+
+फट्याङ्ग्रो गाउँदै र नाच्दै थियो! 🦗🎵
+(phatyāṅgro gāũdai ra nāchdai thiyo!)
+
+"किन यति धेरै काम गर्छौ?" फट्याङ्ग्रोले सोध्यो।
+("kina yati dherai kām garchhau?" phatyāṅgrole sodhyo.)
+
+"जाडो आउँदैछ," कमिलाले भन्यो।
+("jāḍo āũdaichha," kamilāle bhanyo.)
+
+"हामीले खाना सङ्ग्रह गर्नुपर्छ।" 📦
+("hāmīle khānā saṅgraha garnuparchha.")
+
+फट्याङ्ग्रो हाँस्यो र खेल्न गयो। 😄
+(phatyāṅgro hā̃syo ra khelna gayo.)
+
+जाडो आयो। ❄️
+(jāḍo āyo.)
+
+कमिलासँग धेरै खाना थियो। 🍚
+(kamilāsã̄ga dherai khānā thiyo.)
+
+तर फट्याङ्ग्रोसँग केही थिएन। 😢
+(tara phatyāṅgrosã̄ga kehi thiena.)
+
+फट्याङ्ग्रो भोकै थियो।
+(phatyāṅgro bhokai thiyo.)
+
+"कृपया मलाई मद्दत गर्नुहोस्," उसले भन्यो।
+("kṛpayā malāī maddat garnuhos," usle bhanyo.)
+
+कमिलाले उसलाई खाना दियो। ❤️
+(kamilāle uslāī khānā diyo.)
+
+"अब देखि म पनि मेहनत गर्नेछु!" 💪
+("aba dekhi ma pani mehanat garnechhu!")
+
+## English Translation:
+It was a summer day.
+The ant was collecting food.
+The grasshopper was singing and dancing!
+"Why do you work so much?" asked the grasshopper.
+"Winter is coming," said the ant.
+"We must store food."
+The grasshopper laughed and went to play.
+Winter came.
+The ant had lots of food.
+But the grasshopper had nothing.
+The grasshopper was hungry.
+"Please help me," he said.
+The ant gave him food.
+"From now on, I will work hard too!"
+
+## Moral:
+समयमा काम गर, भोलि सुख पा।
+(samayamā kām gara, bholi sukh pā.)
+Work in time, enjoy tomorrow! ⏰
+
+## New Words:
+- कमिला (kamilā) = ant
+- फट्याङ्ग्रो (phatyāṅgro) = grasshopper
+- जाडो (jāḍo) = winter
+- गर्मी (garmī) = summer
+- मेहनत (mehanat) = hard work"""
+    },
+    {
+        "title": "The Golden Egg (सुनको अण्डा)",
+        "category": "stories",
+        "level": 2,
+        "order_index": 27,
+        "content": """# The Golden Egg 🥚✨
+
+A lesson about greed!
+
+## Story in Nepali:
+
+एक किसानसँग एउटा हाँस थियो। 🦆
+(eka kisānasã̄ga euṭā hā̃sa thiyo.)
+
+हरेक दिन, हाँसले सुनको अण्डा दिन्थ्यो! 🥚⭐
+(hareka din, hā̃sale sunako aṇḍā dinthyo!)
+
+किसान खुसी थियो। 😊
+(kisāna khusī thiyo.)
+
+तर उसलाई धेरै चाहियो। 🤔
+(tara uslāī dherai chāhiyo.)
+
+"म सबै सुन एकैचोटि लिन्छु!" 💭
+("ma sabai suna ekaiчhoṭi linchhu!")
+
+उसले हाँसलाई मार्यो। 😢
+(usle hā̃salāī māryo.)
+
+तर भित्र केही थिएन! 😮
+(tara bhitra kehi thiena!)
+
+केवल साधारण हाँस थियो।
+(kewal sādhāraṇa hā̃sa thiyo.)
+
+अब उससँग केही थिएन। 😭
+(aba usasã̄ga kehi thiena.)
+
+## English Translation:
+A farmer had a goose.
+Every day, the goose laid a golden egg!
+The farmer was happy.
+But he wanted more.
+"I will take all the gold at once!"
+He killed the goose.
+But there was nothing inside!
+It was just a regular goose.
+Now he had nothing.
+
+## Moral:
+लोभले सब गुमाउँछ।
+(lobhale saba gumāũchha.)
+Greed makes you lose everything! ⚠️
+
+## New Words:
+- हाँस (hā̃sa) = goose
+- किसान (kisāna) = farmer
+- सुन (suna) = gold
+- अण्डा (aṇḍā) = egg
+- लोभ (lobha) = greed"""
+    },
+    {
+        "title": "School Vocabulary (स्कूलका शब्दहरू)",
+        "category": "vocabulary",
+        "level": 1,
+        "order_index": 28,
+        "content": """# School Vocabulary 🏫
+
+Learn words you use at school every day!
+
+## In the Classroom:
+- **कक्षा** (kakṣā) - Classroom 🚪
+- **शिक्षक** (śikṣaka) - Teacher (male) 👨‍🏫
+- **शिक्षिका** (śikṣikā) - Teacher (female) 👩‍🏫
+- **विद्यार्थी** (vidyārthī) - Student 📚
+- **साथी** (sāthī) - Friend 👫
+- **कुर्सी** (kursī) - Chair 🪑
+- **टेबल** (ṭebala) - Table/Desk
+- **झ्याल** (jhyāla) - Window 🪟
+- **ढोका** (ḍhokā) - Door 🚪
+
+## School Supplies:
+- **कलम** (kalama) - Pen ✒️
+- **पेन्सिल** (pensila) - Pencil ✏️
+- **रबर** (rabara) - Eraser
+- **किताब** (kitāba) - Book 📖
+- **कापी** (kāpī) - Notebook 📓
+- **झोला** (jholā) - Bag 🎒
+- **रङ** (raṅa) - Color 🎨
+- **कैँची** (kaĩchī) - Scissors ✂️
+- **गोन्द** (gonda) - Glue
+
+## Actions at School:
+- **पढ्नु** (paḍhnu) - To read 📖
+- **लेख्नु** (lekhnu) - To write ✍️
+- **सुन्नु** (sunnu) - To listen 👂
+- **बोल्नु** (bolnu) - To speak 🗣️
+- **खेल्नु** (khelnu) - To play ⚽
+- **सिक्नु** (siknu) - To learn 🎓
+
+## Phrases:
+- हाजिर! (hājira!) = Present! (during attendance)
+- गृहकार्य (gṛhakārya) = Homework 📝
+- परीक्षा (parīkṣā) = Exam/Test 📄
+- अवकाश (avakāśa) = Holiday/Break 🎉
+- खाजा समय (khājā samaya) = Snack time 🍱
+
+## Fun Activity:
+Walk around your school and name 10 things in Nepali! 🎯"""
+    },
+    {
+        "title": "Hobbies & Activities (शौक)",
+        "category": "vocabulary",
+        "level": 2,
+        "order_index": 29,
+        "content": """# Hobbies & Activities 🎨⚽
+
+Talk about what you love to do!
+
+## Sports (खेलकुद):
+- **फुटबल** (phuṭabala) - Football/Soccer ⚽
+- **क्रिकेट** (krikeṭ) - Cricket 🏏
+- **दौड** (dauḍa) - Running 🏃
+- **पौडी** (pauḍī) - Swimming 🏊
+- **साइकल** (sāikala) - Cycling 🚴
+- **भलिबल** (bhalibala) - Volleyball 🏐
+- **बास्केटबल** (bāskeṭabala) - Basketball 🏀
+
+## Creative Activities:
+- **चित्र कोर्नु** (chitra kornu) - Drawing 🎨
+- **गाउनु** (gāunu) - Singing 🎤
+- **नाच्नु** (nāchnu) - Dancing 💃
+- **बजाउनु** (bajāunu) - Playing (instrument) 🎸
+- **फोटो खिच्नु** (phoṭo khichnu) - Photography 📸
+
+## Indoor Activities:
+- **पढ्नु** (paḍhnu) - Reading 📚
+- **खेल खेल्नु** (khela khelnu) - Playing games 🎮
+- **पजल** (pajala) - Puzzle 🧩
+- **चेस** (chesa) - Chess ♟️
+- **कार्ड खेल** (kārḍa khela) - Card games 🃏
+
+## Outdoor Fun:
+- **पार्कमा जानु** (pārkamā jānu) - Going to park 🌳
+- **पतङ्ग उडाउनु** (pataṅga uḍāunu) - Flying kites 🪁
+- **बगैँचामा काम** (bagaĩchāmā kāma) - Gardening 🌱
+- **पिकनिक** (piknika) - Picnic 🧺
+
+## Expressing Preference:
+- मलाई _____ मन पर्छ (malāī _____ mana parchha) = I like _____
+- म _____ खेल्न रुचाउँछु (ma _____ khelna ruchāũchhu) = I prefer playing _____
+- मेरो मनपर्ने (mero manaparne) = My favorite
+- रोचक (rochaka) = Interesting
+- रमाइलो (ramāilo) = Fun
+
+## Fun Challenge:
+Tell your family about your three favorite hobbies in Nepali! 🌟"""
+    },
+    {
+        "title": "Daily Routines (दैनिक क्रियाकलाप)",
+        "category": "vocabulary",
+        "level": 2,
+        "order_index": 30,
+        "content": """# Daily Routines ⏰
+
+Learn to talk about your day!
+
+## Morning Routine (बिहानको दिनचर्या):
+- **उठ्नु** (uṭhnu) - To wake up 😴➡️😊
+- **दाँत माज्नु** (dā̃ta mājnu) - To brush teeth 🪥
+- **नुहाउनु** (nuhāunu) - To bathe 🚿
+- **लुगा लाउनु** (lugā lāunu) - To wear clothes 👕
+- **कपाल काढ्नु** (kapāla kāḍhnu) - To comb hair 💇
+- **बिहानको खाजा** (bihānako khājā) - Breakfast 🍳
+- **स्कूल जानु** (skūla jānu) - To go to school 🏫
+
+## Afternoon (दिउँसो):
+- **घर आउनु** (ghara āunu) - To come home 🏠
+- **खाना खानु** (khānā khānu) - To eat lunch 🍽️
+- **गृहकार्य गर्नु** (gṛhakārya garnu) - To do homework 📝
+- **खेल्नु** (khelnu) - To play 🎮
+- **विश्राम गर्नु** (viśrāma garnu) - To rest 😌
+
+## Evening (साँझ):
+- **स्नाक** (snāka) - Snack 🍪
+- **पार्कमा जानु** (pārkamā jānu) - Go to park 🌳
+- **टिभी हेर्नु** (ṭibhī hernu) - Watch TV 📺
+- **किताब पढ्नु** (kitāba paḍhnu) - Read books 📚
+
+## Night (रात):
+- **बेलुकाको खाना** (belukāko khānā) - Dinner 🍛
+- **दाँत माज्नु** (dā̃ta mājnu) - Brush teeth 🪥
+- **सुत्नु** (sutnu) - To sleep 😴
+
+## Time Expressions:
+- बिहान (bihāna) = Morning 🌅
+- दिउँसो (diũso) = Afternoon ☀️
+- साँझ (sā̃jha) = Evening 🌆
+- रात (rāta) = Night 🌙
+- हरेक दिन (hareka dina) = Every day
+- कहिलेकाहीँ (kahilekāhī̃) = Sometimes
+
+## Sample Sentences:
+म बिहान ७ बजे उठ्छु। (ma bihāna 7 baje uṭhchhu.) = I wake up at 7 AM.
+म स्कूल बसमा जान्छु। (ma skūla basamā jānchhu.) = I go to school by bus.
+म साँझ खेल्छु। (ma sā̃jha khelchhu.) = I play in the evening.
+
+## Practice:
+Describe your daily routine to a friend in Nepali! ⭐"""
+    },
+    {
+        "title": "Nepali Festivals (नेपाली चाडपर्वहरू)",
+        "category": "culture",
+        "level": 2,
+        "order_index": 31,
+        "content": """# Nepali Festivals 🎉
+
+Celebrate Nepali culture and traditions!
+
+## Major Festivals:
+
+### Dashain (दशैं) 🎊
+The biggest festival in Nepal!
+- 15 days long
+- Celebrates victory of good over evil
+- Flying kites 🪁
+- Tika and Jamara
+- Family gatherings
+- New clothes
+- **Phrase**: शुभ दशैं! (śubha daśaĩ!) = Happy Dashain!
+
+### Tihar (तिहार) 🪔
+Festival of lights!
+- 5 days long
+- Worship different animals each day
+- Day 1: Crow (काग)
+- Day 2: Dog (कुकुर) 🐕
+- Day 3: Cow (गाई) 🐄
+- Day 4: Ox
+- Day 5: Brothers (भाइटीका)
+- Lights everywhere! ✨
+- **Phrase**: शुभ दीपावली! (śubha dīpāvalī!) = Happy Tihar!
+
+### Holi (होली) 🌈
+Festival of colors!
+- Play with colors
+- Water balloons
+- Music and dance 💃
+- Sweet treats
+- **Phrase**: होली को शुभकामना! (holī ko śubhakāmanā!)
+
+### Teej (तीज) 👗
+Women's festival!
+- Red saris
+- Songs and dances
+- Fasting
+- Beautiful decorations
+
+### Buddha Jayanti (बुद्ध जयन्ती) 🕉️
+Buddha's birthday
+- Visit Buddhist temples
+- Prayers and meditation
+- Peace celebrations ☮️
+
+### Maghe Sankranti (माघे सङ्क्रान्ति)
+- Special foods:
+  - तिल को लड्डु (tila ko laḍḍu) - Sesame laddu
+  - घिउ (ghiu) - Ghee
+  - खिचडी (khicha ḍī) - Special rice dish
+
+## Cultural Words:
+- चाडपर्व (chāḍaparva) = Festival
+- मेला (melā) = Fair 🎡
+- संगीत (saṅgīta) = Music 🎵
+- नृत्य (nṛtya) = Dance
+- भोज (bhoja) = Feast 🍽️
+- पूजा (pūjā) = Prayer/Worship 🙏
+- आशीर्वाद (āśīrvāda) = Blessing
+
+## Festival Foods:
+- सेल रोटी (sela roṭī) - Traditional bread
+- लड्डु (laḍḍu) - Sweet balls
+- जलेबी (jalebī) - Sweet orange spirals  
+- समोसा (samosā) - Savory pastry
+
+## Fun Activity:
+Which festival is your favorite? Learn its special words! 🌟"""
+    },
+    {
+        "title": "Transportation (यातायात)",
+        "category": "vocabulary",
+        "level": 1,
+        "order_index": 32,
+        "content": """# Transportation 🚗🚌
+
+How do you go places?
+
+## Vehicles (सवारी साधन):
+- **बस** (basa) - Bus 🚌
+- **कार** (kāra) - Car 🚗
+- **जिप** (jipa) - Jeep
+- **मोटरसाइकल** (moṭarasāikala) - Motorcycle 🏍️
+- **साइकल** (sāikala) - Bicycle 🚲
+- **स्कुटर** (skuṭara) - Scooter 🛵
+- **ट्याक्सी** (ṭyāksī) - Taxi 🚕
+- **रिक्सा** (riksā) - Rickshaw
+- **ट्रक** (ṭraka) - Truck 🚚
+- **जहाज** (jahāja) - Airplane ✈️
+- **हेलिकप्टर** (helikapṭara) - Helicopter 🚁
+
+## Places:
+- **बस स्टप** (basa sṭapa) - Bus stop
+- **सडक** (saḍaka) - Road/Street 🛣️
+- **पार्किङ** (pārkiṅa) - Parking 🅿️
+- **ट्राफिक** (ṭrāphika) - Traffic 🚦
+- **पुल** (pula) - Bridge 🌉
+- **विमानस्थल** (vimānasthala) - Airport
+
+## Actions:
+- **चढ्नु** (chaḍhnu) - To board/ride 🏃
+- **ओर्लनु** (orlanu) - To get off
+- **चलाउनु** (chalāunu) - To drive 🚗
+- **रोक्नु** (roknu) - To stop 🛑
+- **जानु** (jānu) - To go ➡️
+- **आउनु** (āunu) - To come ⬅️
+
+## Directions:
+- **सिधा** (sidhā) - Straight ⬆️
+- **दायाँ** (dāyā̃) - Right ➡️
+- **बायाँ** (bāyā̃) - Left ⬅️
+- **अगाडि** (agāḍi) - Forward/Ahead
+- **पछाडि** (pachhāḍi) - Behind/Back
+- **नजिक** (najika) - Near
+- **टाढा** (ṭāḍhā) - Far
+
+## Useful Phrases:
+- कहाँ जानुहुन्छ? (kahā̃ jānuhunchha?) = Where are you going?
+- यो बस _____ जान्छ? (yo basa _____ jānchha?) = Does this bus go to _____?
+- कति पैसा? (kati paisā?) = How much money?
+- रोक्नुहोस्! (roknuhos!) = Stop!
+
+## Fun Challenge:
+How many vehicles can you spot on your way to school? Count in Nepali! 🎯"""
+    },
+    {
+        "title": "Nature & Environment (प्रकृति)",
+        "category": "vocabulary",
+        "level": 2,
+        "order_index": 33,
+        "content": """# Nature & Environment 🌿
+
+Connect with nature in Nepali!
+
+## Natural Features:
+- **पहाड** (pahāḍa) - Mountain 🏔️
+- **खोला** (kholā) - River 🏞️
+- **ताल** (tāla) - Lake
+- **जङ्गल** (jaṅgala) - Forest 🌲
+- **समुद्र** (samudra) - Ocean 🌊
+- **आकाश** (ākāśa) - Sky ☁️
+- **बादल** (bādala) - Cloud ☁️
+- **पानी** (pānī) - Water 💧
+- **माटो** (māṭo) - Soil/Earth 
+- **ढुङ्गा** (ḍhuṅgā) - Stone/Rock 🪨
+
+## Plants (बोटबिरुवा):
+- **रूख** (rūkha) - Tree 🌳
+- **फूल** (phūla) - Flower 🌸
+- **घाँस** (ghā̃sa) - Grass 🌱
+- **पात** (pāta) - Leaf 🍃
+- **हाँगा** (hā̃gā) - Branch
+- **जरा** (jarā) - Root
+- **बीउ** (bīu) - Seed 🌰
+
+## Animals (जनावर):
+- **चरा** (charā) - Bird 🦜
+- **पुतली** (putalī) - Butterfly 🦋
+- **मौरी** (maurī) - Bee 🐝
+- **माछा** (māchhā) - Fish 🐟
+- **भ्यागुता** (bhyāgutā) - Frog 🐸
+- **सर्प** (sarpa) - Snake 🐍
+- **गोही** (gohī) - Crocodile 🐊
+- **बाँदर** (bā̃dara) - Monkey 🐵
+- **हात्ती** (hāttī) - Elephant 🐘
+- **गैंडा** (gaĩḍā) - Rhinoceros 🦏
+
+## Weather (मौसम):
+- **घाम** (ghāma) - Sun/Sunny ☀️
+- **वर्षा** (varṣā) - Rain 🌧️
+- **हिउँ** (hiũ) - Snow ❄️
+- **चट्याङ** (chaṭyāṅa) - Lightning ⚡
+- **हावा** (hāvā) - Wind 💨
+- **तूफान** (tūphāna) - Storm 🌪️
+
+## Seasons (ऋतुहरू):
+- **बसन्त** (basanta) - Spring 🌸
+- **गर्मी** (garmī) - Summer ☀️
+- **वर्षा** (varṣā) - Monsoon 🌧️
+- **शरद** (śarada) - Autumn 🍂
+- **हिउँद** (hiũda) - Winter ❄️
+
+## Environmental Words:
+- **सफा** (saphā) - Clean ✨
+- **फोहोर** (phohora) - Dirty
+- **प्रदूषण** (pradūṣaṇa) - Pollution
+- **वातावरण** (vātāvaraṇa) = Environment
+- **रीसाइकल** (rīsāikala) - Recycle ♻️
+
+## Protect Nature:
+- वृक्ष रोपौं (vṛkṣa ropau̇) = Let's plant trees! 🌱
+- पानी बचाऔं (pānī bachāauĩ) = Let's save water! 💧
+- प्रकृति संरक्षण (prakṛti saṅrakṣaṇa) = Nature conservation 🌍
+
+## Fun Activity:
+Take a nature walk and name 15 things you see in Nepali! 🎯"""
+    },
+    {
+        "title": "At the Doctor (डाक्टरकहाँ)",
+        "category": "phrases",
+        "level": 2,
+        "order_index": 34,
+        "content": """# At the Doctor 👨‍⚕️
+
+Learn health-related words!
+
+## Body Parts (शरीरका अङ्गहरू):
+- **टाउको** (ṭāuko) - Head 🧑
+- **आँखा** (ā̃khā) - Eyes 👁️
+- **नाक** (nāka) - Nose 👃
+- **कान** (kāna) - Ear 👂
+- **मुख** (mukha) - Mouth 👄
+- **दाँत** (dā̃ta) - Teeth 🦷
+- **घाँटी** (ghā̃ṭī) - Neck/Throat
+- **छाती** (chhātī) - Chest
+- **पेट** (peṭa) - Stomach 
+- **हात** (hāta) - Hand/Arm ✋
+- **खुट्टा** (khuṭṭā) - Leg/Foot 🦶
+- **औंला** (auĩlā) - Finger/Toe
+
+## Common Ailments:
+- **रुघाखोकी** (rughākhokī) - Cold/Cough 🤧
+- **ज्वरो** (jvoro) - Fever 🤒
+- **पेट दुख्नु** (peṭa dukhnu) - Stomach ache
+- **टाउको दुख्नु** (ṭāuko dukhnu) - Headache 😣
+- **घाँटी दुख्नु** (ghā̃ṭī dukhnu) - Sore throat
+- **चोट** (choṭa) - Injury/Wound 🩹
+- **एलर्जी** (alarjī) - Allergy
+
+## At the Hospital:
+- **अस्पताल** (aspatāla) - Hospital 🏥
+- **डाक्टर** (ḍākṭara) - Doctor 👨‍⚕️
+- **नर्स** (narsa) - Nurse 👩‍⚕️
+- **औषधि** (auṣadhi) - Medicine 💊
+- **सुई** (suī) - Injection/Needle 💉
+- **जाँच** (jā̃cha) - Checkup
+- **उपचार** (upachāra) - Treatment
+
+## Useful Phrases:
+- मलाई बिरामी छ। (malāī birāmī chha.) = I am sick.
+- मलाई पेट दुख्छ। (malāī peṭa dukhchha.) = My stomach hurts.
+- मलाई ज्वरो आएको छ। (malāī jvoro āeko chha.) = I have fever.
+- मलाई डाक्टर चाहिन्छ। (malāī ḍākṭara chāhinchha.) = I need a doctor.
+
+## Staying Healthy:
+- **स्वस्थ** (svastha) - Healthy 💪
+- **व्यायाम** (vyāyāma) - Exercise 🏃
+- **पौष्टिक खाना** (pauṣṭika khānā) - Nutritious food 🥗
+- **विश्राम** (viśrāma) - Rest 😴
+
+## Get Well Wishes:
+- छिटो निको होस्! (chh īṭo niko hos!) = Get well soon!
+- स्वस्थ रहनुहोस्! (svastha rahnuhos!) = Stay healthy!
+
+## Remember:
+Listen to your body and tell adults when you don't feel well! 🌟"""
+    },
+    {
+        "title": "Shopping & Market (बजार)",
+        "category": "phrases",
+        "level": 2,
+        "order_index": 35,
+        "content": """# Shopping & Market 🛍️
+
+Learn to shop in Nepali!
+
+## Shops (पसलहरू):
+- **किराना पसल** (kirānā pasala) - Grocery store 🏪
+- **कपडा पसल** (kapaḍā pasala) - Clothes shop 👕
+- **जुत्ता पसल** (juttā pasala) - Shoe shop 👟
+- **किताब पसल** (kitāba pasala) - Book store 📚
+- **फूल पसल** (phūla pasala) - Flower shop 🌸
+- **फार्मेसी** (phārmesī) - Pharmacy 💊
+
+## Shopping Words:
+- **किन्नु** (kinnu) - To buy 💰
+- **बेच्नु** (bechnu) - To sell
+- **मोल** (mola) - Price/Cost
+- **महँगो** (mahã̄go) - Expensive 💸
+- **सस्तो** (sasto) - Cheap
+- **छुट** (chhuṭa) - Discount
+- **झोला** (jholā) - Bag 🛍️
+- **पैसा** (paisā) - Money 💵
+
+## Useful Questions:
+- **यो कति को हो?** (yo kati ko ho?) = How much is this?
+- **अलि सस्तो हुन्छ?** (ali sasto hunchha?) = Can it be cheaper?
+- **यो छ?** (yo chha?) = Do you have this?
+- **अर्को रङ छ?** (arko raṅa chha?) = Do you have another color?
+- **मलाई _____ चाहिन्छ।** (malāī _____ chāhinchha.) = I need _____.
+
+## Numbers for Shopping:
+- **एक सय** (eka saya) = 100
+- **दुई सय** (duī saya) = 200
+- **पाँच सय** (pā̃cha saya) = 500
+- **एक हजार** (eka hajāra) = 1000
+
+## Nepali Currency:
+- **रुपैयाँ** (rupaiyā̃) - Rupee (NPR)
+- **पैसा** (paisā) - Money/Paisa
+
+## Phrases:
+- धन्यवाद! (dhanyabāda!) = Thank you!
+- फेरि आउनुहोला! (pheri āunuhōlā!) = Please come again!
+- बिल दिनुहोस्। (bila dinuhos.) = Please give the bill.
+
+## Vegetables (तरकारी):
+- **टमाटर** (ṭamāṭara) - Tomato 🍅
+- **प्याज** (pyāja) - Onion 🧅
+- **आलु** (ālu) - Potato 🥔
+- **काउली** (kāulī) - Cauliflower
+- **बन्दा** (bandā) - Cabbage 🥬
+- **करेला** (karelā) - Bitter gourd
+- **भेण्डी** (bheṇḍī) - Okra
+
+## Fun Activity:
+Role play shopping with family - be the shopkeeper or customer! 🎭"""
     }
 ]
 

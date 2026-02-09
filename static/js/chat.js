@@ -39,7 +39,8 @@ async function sendMessage() {
             body: JSON.stringify({
                 message,
                 conversation_history: conversationHistory
-            })
+            }),
+            credentials: 'include'
         });
         
         const data = await response.json();

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Progress Dashboard - Nepali Language Tutor</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <a href="/" class="back-link">← Back to Home</a>
+            <h1>📊 Your Progress Dashboard</h1>
+            <p class="subtitle">Track your learning journey!</p>
+        </header>
+
+        <div id="progressContent">
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">📚</div>
+                    <div class="stat-value" id="totalLessons">0</div>
+                    <div class="stat-label">Total Lessons</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">✅</div>
+                    <div class="stat-value" id="completedLessons">0</div>
+                    <div class="stat-label">Completed</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">🎯</div>
+                    <div class="stat-value" id="completionRate">0%</div>
+                    <div class="stat-label">Completion Rate</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">⭐</div>
+                    <div class="stat-value" id="avgScore">0</div>
+                    <div class="stat-label">Average Score</div>
+                </div>
+            </div>
+
+            <div class="charts-container">
+                <div class="chart-box">
+                    <h3>Overall Progress</h3>
+                    <canvas id="progressChart"></canvas>
+                </div>
+                
+                <div class="chart-box">
+                    <h3>Progress by Category</h3>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+            </div>
+
+            <div class="category-breakdown">
+                <h2>Category Breakdown</h2>
+                <div id="categoryDetails"></div>
+            </div>
+
+            <div class="recent-activity">
+                <h2>Recent Lessons</h2>
+                <div id="recentLessons"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/js/progress.js"></script>
+</body>
+</html>

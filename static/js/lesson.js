@@ -3,17 +3,32 @@ const urlParts = window.location.pathname.split('/');
 const lessonId = parseInt(urlParts[urlParts.length - 1]);
 
 let currentLesson = null;
-let currentUser = JSON.parse(localStorage.getItem('currentUser'));
+let currentUser = null;
 
 // Load lesson on page load
-document.addEventListener('DOMContentLoaded', function() {
+document.addEventListener('DOMContentLoaded', async function() {
+    await getCurrentUser();
     loadLesson();
 });
+
+async function getCurrentUser() {
+    try {
+        const response = await fetch('/api/users/me', {
+            credentials: 'include'
+        });
+        const data = await response.json();
+        currentUser = data.user;
+    } catch (error) {
+        console.error('Error getting user:', error);
+    }
+}
 
 // Load lesson data
 async function loadLesson() {
     try {
-        const response = await fetch(`/api/lessons/${lessonId}`);
+        const response = await fetch(`/api/lessons/${lessonId}`, {
+            credentials: 'include'
+        });
         currentLesson = await response.json();
         
         // Display lesson
